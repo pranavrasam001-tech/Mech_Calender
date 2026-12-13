@@ -2,7 +2,8 @@
 # time spent: 1.5 hrs
 
 ## description:
-Started by creating the main base and side walls of the calendar. Added the front frame with four openings for the day, date, month and year displays. Also created the internal supports and checked the available space for the upcoming components. Kept the top and rear open to make the internal assembly easier.
+Started by making the main base and side walls of the calendar. Added the front frame with four openings for the day, date, month and year displays. Made the inner supports too and checked if there was enough room for all the other parts. Kept the top and rear open so I could easily work on the inside later.
+
 ## Images
 <img width="940" height="601" alt="image" src="https://github.com/user-attachments/assets/1845a16a-446e-4de7-b263-ea85ad0b2267" />
 <img width="431" height="346" alt="image" src="https://github.com/user-attachments/assets/9eacabb0-af6d-4927-85ea-ddbcb7c39c85" />
@@ -18,7 +19,8 @@ Started by creating the main base and side walls of the calendar. Added the fron
 # time spent: 2.5 hrs
 
 ## description:
-Worked on the rotating displays for the calendar. Created separate drums for the days, dates and months, along with four wheels for the year digits. Added the shafts and positioned everything behind the front openings. Adjusted the alignment and checked that each display could rotate independently.
+Next, I started making the displays for the calendar. Created separate drums for the days, dates and months, along with four small wheels for the year. Added the shafts and placed everything behind the front openings. Made some small changes to get everything lined up properly and checked that each display could rotate on its own.
+
 ## Images
 <img width="612" height="653" alt="image" src="https://github.com/user-attachments/assets/8ddfd922-0103-4c32-b6d4-a7f38438d4bb" />
 <img width="940" height="438" alt="image" src="https://github.com/user-attachments/assets/03f0f54a-5f18-40f6-9fce-77f875ba78d4" />
@@ -34,7 +36,8 @@ Worked on the rotating displays for the calendar. Created separate drums for the
 # time spent: 2.5 hrs
 
 ## description:
-Worked on the gear system to control the calendar displays. Created the spur gears and connected them to the rotating mechanisms using shafts. Added three adjustment knobs for the day, date and month displays. Made adjustments to the gear positions and checked their movement.
+Then I worked on the gear system used to move the calendar displays. Made the spur gears and connected them to the rotating parts with shafts. Added three knobs to adjust the day, date and month. Changed the gear positions wherever needed and checked how everything moved when the knobs were turned.
+
 ## Images
 <img width="303" height="241" alt="image" src="https://github.com/user-attachments/assets/bb1794f1-fb24-416f-879f-cc90b68ccbd2" />
 <img width="446" height="250" alt="image" src="https://github.com/user-attachments/assets/7ecb1127-2d6d-40a2-b1d9-fa82cf924448" />
@@ -51,7 +54,8 @@ Worked on the gear system to control the calendar displays. Created the spur gea
 # time spent: 2 hrs
 
 ## description:
-Created the date selection mechanism to handle different month lengths. Added four settings for 28, 29, 30 and 31 days. Designed the stop ring, selector and pawl to control the date movement. Also included a separate leap-year adjustment and checked how the components fit together.
+After that, I worked on the date selector for different month lengths. Added four settings for 28, 29, 30 and 31 days. Made the stop ring, selector and pawl to control how far the date can move. Also added a separate adjustment for February so it can be set to either 28 or 29 days. Checked how all the parts fit and work together.
+
 ## Images
 <img width="356" height="614" alt="image" src="https://github.com/user-attachments/assets/9d8135f8-eb66-4205-8af2-d760d784b292" />
 <img width="879" height="629" alt="image" src="https://github.com/user-attachments/assets/de7d7273-c588-469c-9024-4103a7f81c2e" />
@@ -64,7 +68,8 @@ Created the date selection mechanism to handle different month lengths. Added fo
 # time spent: 2.5 hrs
 
 ## description:
-Brought all the completed components together and checked the overall assembly. Inspected the gears, shafts and rotating displays for proper alignment and movement. Fixed fitting issues and completed the final assembly. Finally, installed the rear and top covers, applied the final colour and prepared the completed product views.
+Finally, I brought all the parts together and completed the assembly. Checked the gears, shafts and display drums to make sure everything was properly aligned and had enough space to move. Made a few small changes to improve the fitting. Once the inside was complete, I added the rear and top covers, applied the final colours and prepared the finished views of the calendar.
+
 ## Images
 <img width="769" height="746" alt="image" src="https://github.com/user-attachments/assets/048ed8d4-ee56-4dcf-baed-0304ba760470" />
 <img width="789" height="865" alt="image" src="https://github.com/user-attachments/assets/46577ca7-bad3-43b8-99cc-c5c9181e1c3a" />
